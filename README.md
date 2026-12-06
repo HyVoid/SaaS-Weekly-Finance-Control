@@ -29,14 +29,6 @@ Waiting 15–20 days after month-end for external bookkeepers to close the gener
 | **Unallocated Fully Burdened Headcount Costs** | Consolidates domestic and EOR contractor payroll alongside statutory employer taxes and benefits by department (`R&D`, `S&M`, `G&A`). | Fully loaded personnel cost by department, base salary vs. employer tax/benefit burden ratio |
 | **Unowned Cross-System Variances & OpEx Leakage** | Routes material cross-system discrepancies (`>5%` threshold) into an accountable exception and cost-reduction ledger. | Cross-system reconciliation flags, assigned action owners, projected monthly OpEx savings ($), implementation status |
 
-## Spreadsheet Preview
-
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
-
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1VkKdUxEwT5TohdPznchNt0PQGoqToXjX/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
-
 ---
 
 ## Step-by-Step Tutorial: How to Run a Weekly SaaS Finance & KPI Audit
