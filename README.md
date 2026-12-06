@@ -687,7 +687,6 @@ These deadlines are reference operating targets, not automated scheduling guaran
 | Excel version | Microsoft 365 recommended; Excel 2021 or later as a reference minimum | Dynamic-array functions such as `LET`, `FILTER`, `UNIQUE`, `SORT`, `HSTACK`, and `VSTACK` may not work in older Excel versions. Confirm function availability in the target environment. |
 | Data volume | Recommended limit of approximately 50,000 rows per input table | Larger tables may increase calculation latency. The reference design recommends archiving closed historical records when volumes grow substantially. |
 | Collaboration | OneDrive for Business or SharePoint | Preserve table names, headers, named ranges, and calculation structures during collaborative editing. |
-| Google Sheets | Migration is possible with formula adaptation | Excel structured references such as `Table[Field]` must be translated. Formula and dynamic-array behavior should be retested after migration. |
 | Source integration | Periodic snapshots from existing business systems | Direct API synchronization is not established by this workbook design. Imported data requires source mapping and validation. |
 
 The browser version and Excel version are distinct delivery formats. The availability of a published HTML application, live demo, downloadable workbook, or purchase page depends on the actual deployment and distribution links configured by the project owner.
@@ -783,7 +782,7 @@ These are implementation specifications. The actual completeness, correctness, a
 ### Future development
 
 - **Weeks 1–4:** Run the Excel workflow through repeated weekly reporting cycles. Validate KPI definitions, period alignment, source mappings, and management review procedures.
-- **Months 2–3:** Evaluate online collaboration and AI-assisted source extraction. Consider migration to Google Sheets or another collaborative environment only after validating formula compatibility and governance requirements.
+- **Months 2–3:** Evaluate online collaboration and AI-assisted source extraction. Consider migration to another collaborative environment only after validating formula compatibility and governance requirements.
 - **Month 6 onward:** If customer and transaction volumes outgrow the workbook, consider moving calculation-intensive processing to SQL or Python while retaining a compact executive reporting interface.
 
 The migration path preserves the business logic and data definitions rather than treating the spreadsheet itself as the permanent system boundary.
