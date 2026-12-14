@@ -431,7 +431,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** Use the **Report a bug** issue form under this repository's **Issues** tab (include the workbook version, your Excel version, the affected worksheet or workflow step, expected vs. actual result, and reproducible steps).
+- **Report a bug or issue:** [Open the Report a bug issue form](https://github.com/HyVoid/SaaS-Weekly-Finance-Control/issues/new?template=bug-report.yml) under this repository's **Issues** tab (include the workbook version, your Excel version, the affected worksheet or workflow step, expected vs. actual result, and reproducible steps).
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, customer-level subscription exports, payroll records, bank statements, board materials, CRM contact lists, confidential forecasts, credentials, or screenshots containing sensitive company data in public GitHub issues or discussions. Use fictitious customer/employee IDs and synthetic financial values. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing and use synthetic data whenever uncertain.*
