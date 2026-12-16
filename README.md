@@ -453,7 +453,7 @@ If you are building out a broader startup finance, liquidity, and pricing toolki
 
 - **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Forecasts multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Models rolling short- and medium-term liquidity under changing operating and financial assumptions to surface upcoming cash crunches.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Links income statement, balance sheet, and cash flow forecasts with working capital and debt schedules for board and investor modeling.
+- **[3-statement-financial-forecast](https://github.com/HyVoid/3-statement-financial-forecast)** — Links income statement, balance sheet, and cash flow forecasts with working capital and debt schedules for board and investor modeling.
 - **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Governs pricing adjustments through configurable analytical guardrails to prevent unnecessary revenue volatility.
 - **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Allocates shared corporate and vendor invoices across multiple legal entities or business units using configurable, auditable methodologies.
 
